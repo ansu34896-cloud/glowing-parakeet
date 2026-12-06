@@ -1,0 +1,7 @@
+        <ImageView
+            android:id="@+id/portraitOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Portrait preview"
+            android:scaleType="centerCrop"
+            android:visibility="gone" />
